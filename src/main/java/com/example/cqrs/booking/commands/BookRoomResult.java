@@ -1,4 +1,10 @@
 package com.example.cqrs.booking.commands;
 
-public class BookRoomResult {
-}
+import java.math.BigDecimal;
+
+public record BookRoomResult(
+        Long bookingId,
+        BigDecimal totalPrice,
+        String status
+) {}
+

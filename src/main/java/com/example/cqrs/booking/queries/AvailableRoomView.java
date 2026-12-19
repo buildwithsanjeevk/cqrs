@@ -1,4 +1,11 @@
 package com.example.cqrs.booking.queries;
 
-public class AvailableRoomView {
+import java.math.BigDecimal;
+
+public record AvailableRoomView(
+        Long roomId,
+        String roomNumber,
+        String roomType,
+        BigDecimal pricePerNight
+) {
 }
