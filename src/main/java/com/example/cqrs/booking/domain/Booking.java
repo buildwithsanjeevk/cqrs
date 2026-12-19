@@ -3,7 +3,6 @@ package com.example.cqrs.booking.domain;
 import jakarta.persistence.*;
 
 import java.math.BigDecimal;
-import java.time.Instant;
 import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 
@@ -52,7 +51,7 @@ public class Booking {
         booking.checkOut = checkOut;
         booking.status = BookingStatus.CONFIRMED;
         booking.totalPrice = room.getPricePerNight().multiply(BigDecimal.valueOf(nights));
-        booking.createdAt = LocalDate.from(Instant.now());
+        booking.createdAt = LocalDate.now();
         return booking;
     }
 
