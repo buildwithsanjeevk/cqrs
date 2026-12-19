@@ -1,0 +1,13 @@
+spring:
+    datasource:
+        url: jdbc:postgresql://localhost:3306/hotel_cqrs
+        username: postgres
+        password: postgres
+    jpa:
+        open-in-view: false
+        hibernate:
+          ddl-auto: update
+          show-sql: true
+        properties:
+          hibernate:
+            format_sql: true
